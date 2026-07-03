@@ -1,6 +1,12 @@
+<<<<<<< HEAD
 Flask
 scikit-learn
 pandas
 numpy
 joblib
 gunicorn
+=======
+streamlit
+pandas
+scikit-learn
+>>>>>>> 5194eb2b52f1536eaece755cdfcd3e94d4d702f4
